@@ -25,7 +25,7 @@ checkAuth();
         <li class="nav-item"><a href="clientes.php" class="nav-link">Clientes</a></li>
         <li class="nav-item"><a href="productos.php" class="nav-link">Productos</a></li>
         <li class="nav-item"><a href="contratos.php" class="nav-link">Contratos</a></li>
-        <li class="nav-item"><a href="ventas.php" class="nav-link">Ventas</a></li>
+        <li class="nav-item"><a href="pasarela.php" class="nav-link">Pasarela de Pago</a></li>
       </ul>
       <span class="navbar-text text-light me-3">Hola, <?=htmlspecialchars($_SESSION['username'])?></span>
       <a href="logout.php" class="btn btn-danger btn-sm">Cerrar sesión</a>

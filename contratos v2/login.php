@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($user && password_verify($password, $user['password'])) {
         $_SESSION['user_id'] = $user['id'];
         $_SESSION['username'] = $user['username'];
-        header('Location: clientes.php');
+        header('Location: pasarela.php');
         exit;
     } else {
         $mensaje = "Usuario o contraseña incorrectos";
@@ -46,6 +46,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
             <button type="submit" class="btn btn-primary w-100">Ingresar</button>
         </form>
+        <div class="text-center mt-3">
+            <a href="registro.php" class="small">Crear cuenta y aceptar contrato</a>
+        </div>
     </div>
 </body>
 </html>
